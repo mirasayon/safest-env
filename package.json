@@ -1,0 +1,61 @@
+{
+    "name": "safest-env",
+    "version": "0.0.1",
+    "description": "A tiny library for precise checking environment variables",
+    "keywords": [
+        "env",
+        ".env",
+        "dotenv",
+        "env",
+        "env",
+        "var",
+        "environment",
+        "environment",
+        "variable",
+        "validation"
+    ],
+    "funding": "https://github.com/sponsors/mirasayon",
+    "homepage": "https://github.com/mirasayon/safest-env#readme",
+    "bugs": {
+        "url": "https://github.com/mirasayon/safest-env/issues"
+    },
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/mirasayon/safest-env.git"
+    },
+    "license": "MIT",
+    "author": {
+        "name": "Miralisher",
+        "email": "mirasayon@ya.ru",
+        "url": "https://mirasayon.com"
+    },
+    "type": "module",
+    "exports": {
+        ".": "./dist/index.js",
+        "./errors": "./dist/errors.js"
+    },
+    "scripts": {
+        "test": "vitest",
+        "build": "rimraf ./dist && tsc --build",
+        "build:hot": "rimraf ./dist && tsc --watch",
+        "inspect:hot": "tsc --watch --noEmit",
+        "inspect": "tsc --noEmit",
+        "example": "node ./tests/example.ts"
+    },
+    "dependencies": {
+        "zod": "^4.1.1"
+    },
+    "devDependencies": {
+        "@types/node": "^24.3.0",
+        "rimraf": "^6.0.1",
+        "typescript": "^5.9.2",
+        "vitest": "^3.2.4"
+    },
+    "files": [
+        "./dist"
+    ],
+    "engines": {
+        "node": ">=20"
+    }
+}
+
